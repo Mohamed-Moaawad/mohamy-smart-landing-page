@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@plugin './hero.ts';
+/* Note: You may need to change the path to fit your project structure */
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --main-color: #EF950A;
+  --white-color: #FBFAE8;
+  --text-color: #FBFAE8A6;
+  --bg-color: #0A0A0A;
+  --danger-color: #CA0000;
+  --success-color: #34BF49;
+
+  --sm-radius: 16px;
+  --lg-radius: 28px;
+
+  --blur: blur(10px);
+  --blur-color: #5a595734;
+
+  --transition: all .3s;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  direction: rtl;
+  background-color: var(--bg-color);
+  color: var(--white-color);
+  min-height: 100vh;
+}
+
+body::selection {
+  background-color: var(--main-color);
+  color: var(--white-color);
+}
+
+body::-webkit-scrollbar{
+  background-color: #0A0A0A;
+  width: 8px;
+}
+
+body::-webkit-scrollbar-thumb{
+  background-color: #EF950A;
+  border-radius: var(--lg-radius);
+}
+
+button.main-btn {
+  padding: 12px 24px;
+  background-color: var(--main-color);
+  border: none;
+  border-radius: var(--sm-radius);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.head-title h3 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--white-color);
+}
+
+.head-title h3 span {
+  color: var(--main-color);
+}
+
+.head-title p {
+  font-size: 1rem;
+  color: var(--text-color);
+  font-weight: 500;
+  margin-top: 12px;
+}
+
+.head-title.text-start {
+  width: 50%;
+}
+
+@media (max-width: 991px) {
+  .head-title.text-start {
+    width: 80%;
+  }
+}

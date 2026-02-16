@@ -1,0 +1,91 @@
+.how-to-use-section {
+}
+
+.how-to-use-section ul {
+    position: relative;
+    padding-right: 25px;
+}
+
+.how-to-use-section ul::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #1F2B15;
+    border-radius: 30px;
+}
+
+.how-to-use-section ul::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 4px;
+    height: 20%;
+    background-color: var(--main-color);
+    border-radius: 30px;
+}
+
+.how-to-use-section ul li {
+    margin-bottom: 90px;
+
+}
+
+.how-to-use-section ul li h5 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--main-color);
+    margin-bottom: 12px;
+
+}
+
+.how-to-use-section ul li p {
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+.how-to-use-section .images {
+    position: relative;
+    /* background-color: red; */
+    height: 650px;
+}
+
+.how-to-use-section .images .image {
+    position: absolute;
+    width: 48%;
+    height: 70%;
+    border-radius: var(--lg-radius);
+    overflow: hidden;
+}
+
+.how-to-use-section .images .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.how-to-use-section .images img.vector {
+    position: absolute;
+    left: 50%;
+    top: 0px;
+    width: 15%;
+}
+
+.how-to-use-section .images .image:nth-child(2) {
+    left: 0;
+    top: 0px;
+}
+
+.how-to-use-section .images .image:nth-child(3) {
+    right: 0;
+    top: 130px;
+}
+
+@media (max-width: 1000px){
+    .how-to-use-section .images .image{
+        height: 50%;
+    }
+}
