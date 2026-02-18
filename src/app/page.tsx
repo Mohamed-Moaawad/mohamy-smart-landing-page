@@ -8,6 +8,7 @@ import TestimonialsSection from '@/components/testimonialsSection/TestimonialsSe
 import ContactSection from '@/components/contactSection/ContactSection';
 import CallToAction from '@/components/callToAction/CallToAction';
 import Footer from '@/components/footer/Footer';
+import AboutSection from '@/components/aboutSection/AboutSection';
 
 
 
@@ -16,6 +17,7 @@ export default function Home() {
     <main>
       <Header />
       <HeroSection />
+      <AboutSection />
       <FeaturesSection />
       <WhoWeAreSection />
       <HowToUseSection />

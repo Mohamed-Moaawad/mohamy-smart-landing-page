@@ -8,6 +8,7 @@ import logo from '../../../public/images/logo.png';
 
 import { FaTiktok } from "react-icons/fa6";
 import { FaFacebook, FaInstagram } from "react-icons/fa";
+import Link from 'next/link';
 
 const Footer = () => {
     return (
@@ -54,8 +55,12 @@ const Footer = () => {
                     </div>
 
 
-                    <div className="copyright w-full mt-5">
+                    <div className="w-full flex flex-col justify-center items-center mt-5">
                         <p>قانوني للتكنولوجيا الذكيه - EGY Legal for smart technology</p>
+                        <ul className='mt-3'>
+                            <li><Link href={'/privacy-policy'}>سياسة الخصوصية</Link></li>
+                            <li><Link href={'/refund-policy'}>سياسة الاسترداد والإلغاء</Link></li>
+                        </ul>
                     </div>
                     {/* <div className="copyright w-full mt-5">
                         جميع الحقوق محفوظة © 2025 , CodeCept | صنع بكل حب 💙 تنفيذ و تطوير CodeCept
